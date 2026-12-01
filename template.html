@@ -55,7 +55,7 @@
       <figure><img src="assets/shot-4-dark.webp" width="1280" height="822" alt="My Work panel matching Canvas dark mode" loading="lazy"><figcaption>Follows Canvas dark mode</figcaption></figure>
       <figure><img src="assets/shot-5-settings.webp" width="1280" height="822" alt="RJ Tasks for Students settings page with student and teacher modes and section toggles" loading="lazy"><figcaption>Simple settings</figcaption></figure>
     </div>
-    <p class="shots-note">Screenshots use sample classes and assignments.</p>
+    <p class="shots-note">Screenshots use sample classes and assignments and show version 1.x. See <a href="whats-new.html">What's new</a> for version 2.0.</p>
 
     <div class="body">
       <div class="main">
@@ -70,11 +70,23 @@
             <div class="feature">
               <h3>Catch Up</h3>
               <p>All your overdue work, with the one that could raise your grade the most at the top, worked out from your own Canvas grades and category weights. If a teacher hides class totals, those items come after, sorted by points.</p>
-              <p class="disclaimer"><strong>Estimates, not your official grade.</strong> Each number assumes full credit (100% on that assignment). Your teacher decides late penalties and whether late work is accepted, and RJ Tasks for Students can't see those rules. Your official grade is in My RJ.</p>
+              <p class="disclaimer"><strong>Estimates, not your official grade.</strong> Each number assumes full credit (100% on that assignment). Your teacher decides late penalties and whether late work is accepted, and RJ Tasks for Students can't see those rules. Your grade in Canvas is the official one.</p>
             </div>
             <div class="feature">
               <h3>Week at a glance</h3>
               <p>How many things are due on each of the next seven days, so a heavy Thursday doesn't sneak up on you.</p>
+            </div>
+            <div class="feature">
+              <h3>New feedback</h3>
+              <p>Teacher comments, rubric scores and markup on your paper that you haven't opened yet, each linking to where it is in Canvas.</p>
+            </div>
+            <div class="feature">
+              <h3>Grades and goals on your Dashboard</h3>
+              <p>Your current grade on each class card. Pick a goal for a class and see what it would take to reach it.</p>
+            </div>
+            <div class="feature">
+              <h3>Red and White days</h3>
+              <p>Whether today is a Red or White day, at the top of the panel and in Week at a glance.</p>
             </div>
             <div class="feature">
               <h3>My Work, everywhere in Canvas</h3>
@@ -86,15 +98,20 @@
             </div>
             <div class="feature">
               <h3>Readable by design</h3>
-              <p>No themes or color tricks that make Canvas hard to read. Text drawn in your course colors is adjusted automatically so it stays readable.</p>
+              <p>Nothing that changes how your teachers' pages look. Text drawn in your course colors is adjusted automatically so it stays readable.</p>
             </div>
           </div>
         </section>
 
         <section id="install" aria-labelledby="install-title">
           <h2 id="install-title">Install</h2>
-          <p>RJ Tasks for Students should already be on your school laptop, so you don't need to install anything. Open <a href="https://rjhs.instructure.com">Canvas</a> and look on the right side of your Dashboard, or for the <strong>My Work</strong> button in the bottom-right corner.</p>
-          <p>Not there? <a href="https://microsoftedge.microsoft.com/addons/detail/bpmcgpoplgdeklojcndcjmdffjmkaeji">Add it from the Edge store</a>, in Microsoft Edge.</p>
+          <p>Get RJ Tasks for Students from the Edge store, in Microsoft Edge:</p>
+          <ol class="guide-steps">
+            <li>Open Microsoft Edge and go to the <a href="https://microsoftedge.microsoft.com/addons/detail/bpmcgpoplgdeklojcndcjmdffjmkaeji">RJ Tasks for Students page in the Edge store</a>.</li>
+            <li>Click <strong>Get</strong>, then <strong>Add extension</strong>.</li>
+            <li>Open <a href="https://rjhs.instructure.com">Canvas</a>. RJ Tasks for Students appears on the right side of your Dashboard. On other Canvas pages, click <strong>My Work</strong> in the bottom-right corner.</li>
+          </ol>
+          <p>Updates install on their own.</p>
           <p><a class="btn self-start" href="walkthrough.html">See the step-by-step walkthrough</a></p>
         </section>
 
@@ -104,7 +121,7 @@
           <div class="privacy">
             <div><b>Data collected</b>None. No analytics, tracking, accounts or ads.</div>
             <div><b>Talks to</b>Only rjhs.instructure.com, using your own Canvas sign-in.</div>
-            <div><b>Reads</b>Your classes, due dates, missing work and the grades you can already see in Canvas.</div>
+            <div><b>Reads</b>Your classes, due dates, missing work, the grades you can already see in Canvas, and new feedback and announcements from your teachers.</div>
             <div><b>Changes</b>Only what you click: marking something done, or adding a personal to-do in your Canvas planner.</div>
             <div><b>Browser permission</b>"Storage", to remember your settings. Nothing else.</div>
             <div><b>Teacher settings</b>If a teacher hides class totals, RJ Tasks for Students hides grade percentages for that class too.</div>
@@ -125,16 +142,8 @@
             <p>Make sure you're on rjhs.instructure.com and reload the page. In Edge, open <code>edge://extensions</code> and check that RJ Tasks for Students is listed and switched on. On the classic dashboard, look in the right-hand column instead of the corner.</p>
           </details>
           <details>
-            <summary>Edge asks me to turn off "developer mode extensions"</summary>
-            <p>Edge shows this reminder for any extension installed by hand. Choose to keep it. When Ed Tech installs it for you, the reminder doesn't appear.</p>
-          </details>
-          <details>
-            <summary>RJ Tasks for Students stopped working after I cleaned up my Downloads</summary>
-            <p>The {{FOLDER}} folder was probably deleted. Download it again, put the folder in Documents, and repeat step 5.</p>
-          </details>
-          <details>
             <summary>A Catch Up number doesn't match my grade</summary>
-            <p>Catch Up shows estimates that assume full credit (100% on that assignment). Late penalties, extra rules your teacher uses, and grades that haven't been posted yet can all change the real result. Your official grade is in My RJ. If the numbers look very different, the item is marked "about."</p>
+            <p>Catch Up shows estimates that assume full credit (100% on that assignment). Late penalties, extra rules your teacher uses, and grades that haven't been posted yet can all change the real result. Your grade in Canvas is the official one. If the numbers look very different, the item is marked "about."</p>
           </details>
           <details>
             <summary>Can I see my practices and games next to my assignments?</summary>
@@ -153,14 +162,12 @@
           <dl class="details">
             <dt>Version</dt><dd>{{VERSION}}</dd>
             <dt>Updated</dt><dd>{{UPDATED}}</dd>
-            <dt>Size</dt><dd>{{ZIPKB}} KB</dd>
             <dt>Browser</dt><dd>Microsoft Edge</dd>
             <dt>Works on</dt><dd>rjhs.instructure.com</dd>
             <dt>Language</dt><dd>English</dd>
             <dt>Made by</dt><dd>Regis Jesuit Ed Tech</dd>
           </dl>
-          <p class="rail-text">SHA-256 of the download, for IT to check:</p>
-          <p class="hash">{{SHA256}}</p>
+          <p class="rail-text"><a href="whats-new.html">What's new and what's coming</a></p>
         </div>
         <div class="panel">
           <h3>Bugs and feature requests</h3>
