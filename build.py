@@ -4,7 +4,7 @@ Run after a new version goes live in the Edge store (update VERSION and UPDATED)
 import hashlib, os
 from illustrations import ILL_DOWNLOAD, ILL_EXTRACT, ILL_ADDRESS, ILL_DEVMODE, ILL_LOAD, ILL_PIN
 
-VERSION = "2.0.0"
+VERSION = "2.1.0"
 UPDATED = "December 1, 2026"
 # Installed from the Edge store since November 2026; no download zip on this site.
 FOLDER = f"rj-tasks-for-students-{VERSION}"
