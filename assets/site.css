@@ -174,3 +174,11 @@ footer { border-top: 1px solid var(--line); padding-block: 22px 40px; color: var
 .jump-list { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 0; padding: 0; list-style: none; }
 .jump-list a { display: inline-block; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); text-decoration: none; font-weight: 600; }
 .walk .note-box { background: var(--note); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; }
+
+/* gpa.html: letter, cutoff and points table */
+.gpa-table { border-collapse: collapse; width: 100%; max-width: 520px; font-size: 0.95rem; background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.gpa-table th, .gpa-table td { padding: 6px 12px; border-bottom: 1px solid var(--line); text-align: left; }
+.gpa-table thead th { font-size: 0.82rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+.gpa-table td.n { font-variant-numeric: tabular-nums; }
+.gpa-example { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 18px; color: var(--ink); max-width: 68ch; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

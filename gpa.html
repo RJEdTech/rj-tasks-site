@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How RJ Tasks Estimates Your GPA</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Exactly how RJ Tasks for Students estimates your semester GPA and projected GPA from your Canvas grades, using Regis Jesuit's grading scale, and why other tools can show a different number.">
+<link rel="icon" type="image/png" href="assets/icon-48.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <span class="who">Regis Jesuit · Ed Tech</span>
+    <nav aria-label="Page sections">
+      <a href="#semester">This semester</a>
+      <a href="#projected">Projected GPA</a>
+      <a href="#different">Why numbers differ</a>
+      <a href="./">RJ Tasks for Students</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap policy guide">
+  <h1>How RJ Tasks estimates your GPA</h1>
+  <p class="lede">RJ Tasks works out your GPA from your Canvas grades using Regis Jesuit's own grading scale. This page explains every step, so you can check it yourself.</p>
+  <p class="tip">Every GPA in RJ Tasks is an estimate. Your official GPA is the one in myRJ: click your photo, then Profile, then Performance. Final exams and the grades your teachers post at the end of the semester can change it.</p>
+
+  <h2 id="semester">Your semester GPA</h2>
+  <ol class="guide-steps">
+    <li><strong>Which classes count.</strong> Your academic classes this semester. Clubs, RaiderQuest, advisory and IMPACT don't count, because they aren't part of your GPA in myRJ. A class whose teacher hides the class total isn't counted, and neither is a class with no grades yet.</li>
+    <li><strong>Your current grade in each class.</strong> The current grade Canvas shows you, which counts only work that has been graded so far.</li>
+    <li><strong>Grade to letter.</strong> RJ Tasks uses the cutoffs in RJ's Canvas grading scheme, in the table below. Grades round to the nearest whole percent at RJ, so 96.5% counts as 97%, an A+. Starting in version 2.1, if Canvas shows a letter for the class, RJ Tasks uses that letter.</li>
+    <li><strong>Letter to points.</strong> From the table below.</li>
+    <li><strong>The weighted bonus.</strong> AP classes, and a few advanced classes RJ weights the same way, add 1.00 point, but only for a C- or higher. A D+, D, D- or F in a weighted class gets the regular points. Honors classes and dual-enrollment (DE) classes don't get the bonus unless they're on RJ's weighted list.</li>
+    <li><strong>Average.</strong> Every semester class counts the same (each is half a credit), so your GPA is the plain average of the points. The weighted GPA uses the bonus points. The unweighted GPA, shown starting in version 2.1, doesn't.</li>
+  </ol>
+
+  <table class="gpa-table">
+    <caption class="sr-only">RJ letters, the lowest Canvas percent for each, and the points</caption>
+    <thead><tr><th scope="col">Letter</th><th scope="col">From</th><th scope="col">Points</th><th scope="col">Weighted class</th></tr></thead>
+    <tbody>
+        <tr><td>A+</td><td class="n">96.5%</td><td class="n">4.33</td><td class="n">5.33</td></tr>
+        <tr><td>A</td><td class="n">92.5%</td><td class="n">4.00</td><td class="n">5.00</td></tr>
+        <tr><td>A-</td><td class="n">89.5%</td><td class="n">3.67</td><td class="n">4.67</td></tr>
+        <tr><td>B+</td><td class="n">86.5%</td><td class="n">3.33</td><td class="n">4.33</td></tr>
+        <tr><td>B</td><td class="n">82.5%</td><td class="n">3.00</td><td class="n">4.00</td></tr>
+        <tr><td>B-</td><td class="n">79.5%</td><td class="n">2.67</td><td class="n">3.67</td></tr>
+        <tr><td>C+</td><td class="n">76.5%</td><td class="n">2.33</td><td class="n">3.33</td></tr>
+        <tr><td>C</td><td class="n">72.5%</td><td class="n">2.00</td><td class="n">3.00</td></tr>
+        <tr><td>C-</td><td class="n">69.5%</td><td class="n">1.67</td><td class="n">2.67</td></tr>
+        <tr><td>D+</td><td class="n">66.5%</td><td class="n">1.33</td><td class="n">1.33</td></tr>
+        <tr><td>D</td><td class="n">62.5%</td><td class="n">1.00</td><td class="n">1.00</td></tr>
+        <tr><td>D-</td><td class="n">59.5%</td><td class="n">0.67</td><td class="n">0.67</td></tr>
+        <tr><td>F</td><td class="n">below 59.5%</td><td class="n">0.00</td><td class="n">0.00</td></tr>
+    </tbody>
+  </table>
+  <p>Grades that don't count toward GPA, like P (pass), I (incomplete) or no grade, are left out completely.</p>
+
+  <h3>Which classes are weighted</h3>
+  <p>RJ Tasks uses the list of classes on myRJ's "AP Course" grade plan, the same list myRJ uses. That's every AP class, plus a few advanced classes RJ weights the same way, such as Calculus 3, Advanced Math Topics and Advanced Spanish for Heritage Speakers. The list is checked against myRJ every August.</p>
+
+  <h2 id="projected">Projected GPA (Beta, coming in version 2.1)</h2>
+  <p>Your semester GPA only covers this semester. Your official GPA covers every semester you've had at RJ. The projected GPA puts the two together.</p>
+  <ol class="guide-steps">
+    <li>You type in your GPA from myRJ: unweighted, weighted, or both. RJ Tasks never mixes them.</li>
+    <li>You pick your grade, so RJ Tasks can estimate how many semester grades are already in that GPA. Most RJ students take 7 graded classes a semester, so it uses 7 for each semester you've finished. If you know the real number, you can type it under Advanced.</li>
+    <li>RJ Tasks adds this semester's classes to your GPA, each class counting the same as every past class.</li>
+  </ol>
+  <div class="gpa-example">
+    <p><strong>Example.</strong> A sophomore in the spring has a 3.50 unweighted GPA from 4 finished semesters, so about 28 semester grades. This semester's 7 classes are worth 25.00 points.<br>
+    (3.50 × 28 + 25.00) ÷ 35 = 3.51. The projected unweighted GPA is <strong>3.51</strong>.</p>
+  </div>
+  <p>What you type stays in your own browser on this computer. It's never sent to Canvas, myRJ or anywhere else.</p>
+  <p>When we checked these rules against RJ's official GPAs, they matched exactly for about 93 of every 100 students. Most of the rest had transferred to RJ, and grades from another school can change the official number. That's why this feature is a Beta: if your projection looks off, tell your teacher or Mr. Beyer.</p>
+
+  <h2 id="different">Why other tools can show a different number</h2>
+  <ul>
+    <li><strong>A different scale.</strong> Many GPA tools use a scale where an A+ is 4.00, not RJ's 4.33, or use cutoffs that don't round the way RJ does.</li>
+    <li><strong>A different weighting.</strong> Some tools add points for Honors classes or give every AP grade the bonus, even below a C-. RJ doesn't.</li>
+    <li><strong>Different classes.</strong> Some tools count clubs, RaiderQuest or classes with no grades yet.</li>
+    <li><strong>Mid-semester grades.</strong> Any GPA from current Canvas grades is a snapshot. Your semester grade, with the final exam, is what goes into your official GPA.</li>
+  </ul>
+
+  <h2>Check it yourself</h2>
+  <p>When final grades are posted, open myRJ (your photo, then Profile, then Performance) and compare. Take your semester letters, look up each one in the table above, add the bonus for weighted classes from C- up, and average them. If RJ Tasks shows something different, <a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=4SwuQZc-CEClZjjFdYLisQzihhIB-7hPp9L3AOSeJONUMko2MlZGRzNET1YyTU8wNUM1SjUzN01LSC4u" target="_blank" rel="noopener noreferrer">tell us with the RJ Tasks for Students form</a>.</p>
+</main>
+<footer><div class="wrap">How RJ Tasks estimates your GPA · Regis Jesuit High School Ed Tech · <a href="./">RJ Tasks for Students</a> · <a href="whats-new.html">What's new</a></div></footer>
+</body>
+</html>
