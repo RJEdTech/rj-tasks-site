@@ -24,6 +24,7 @@ def step(title, body, img, alt, wide=False, cap=CAP):
     return (f'<li class="{cls}" id="step-{n}"><div class="step-text"><span class="num" aria-hidden="true">{n}</span>'
             f'<h3>{title}</h3>{body}</div>{fig(img, alt, cap)}</li>')
 
+SET = "The RJ Tasks Settings page."
 see = [
  step("Use Card View on your Dashboard",
   "<p>Grades, missing work and what's due show up on your class <strong>cards</strong>. If your Dashboard is a list, switch it:</p>"
@@ -33,30 +34,50 @@ see = [
   "mi-cardview.webp", "Dashboard menu open with Card View circled"),
  step("Read each class card",
   "<ul><li><strong>1</strong> Your grade in that class. <strong>Set goal</strong> shows what it would take to reach the grade you want.</li>"
-  "<li><strong>2</strong> Missing work. Click it to list each one.</li>"
-  "<li><strong>3</strong> New feedback and announcements from your teacher.</li>"
-  "<li><strong>4</strong> What's due next in that class. Click one to open it.</li></ul>",
-  "mi-card.webp", "One class card with the grade, missing chip, new from teacher chip and Due next list circled"),
+  "<li><strong>2</strong> <strong>Modules</strong> and <strong>Grades</strong> take you straight there.</li>"
+  "<li><strong>3</strong> Missing work. Click it to list each one. New feedback from your teacher shows here too.</li>"
+  "<li><strong>4</strong> What's due next, with the date. Click one to open it, or check the box when it's done. It's marked done in Canvas too.</li></ul>",
+  "mi-card.webp", "One class card with the grade, Modules and Grades links, missing chip and Due next list circled"),
  step("Scroll down for your widgets",
-  "<p>Under your class cards:</p><ul><li><strong>1</strong> <strong>Up Next</strong>: your next 5 things to do.</li>"
-  "<li><strong>2</strong> <strong>Semester GPA</strong>: an estimate, not your official GPA. The official one is in myRJ.</li>"
-  "<li><strong>3</strong> <strong>Quick notes</strong>: type a reminder right on your Dashboard.</li></ul>",
-  "mi-widgets.webp", "Up Next, Semester GPA and Quick notes widgets below the class cards", wide=True),
+  "<p>Under your class cards:</p><ul><li><strong>1</strong> <strong>Busy weeks ahead</strong>: the next four school weeks. Darker days have more due, and a star marks a test or big project.</li>"
+  "<li><strong>2</strong> <strong>Grades over time</strong>: every class's grade on one chart.</li>"
+  "<li><strong>3</strong> <strong>Quick notes</strong>: type a reminder right on your Dashboard.</li></ul>"
+  "<p>Up Next and your GPA estimate are in the RJ Tasks panel on the right.</p>",
+  "mi-widgets.webp", "Busy weeks ahead, Grades over time and Quick notes widgets below the class cards", wide=True),
+ step("See what moved your grade",
+  "<ul><li><strong>1</strong> Point at a class's line to see its scores as dots. Point at a dot to see which assignment moved your grade, and click it to open that assignment.</li>"
+  "<li><strong>2</strong> Click a class's <strong>color square</strong> to hide or show its line. Click its <strong>name</strong> to see just that class.</li></ul>"
+  "<p>Your grade in Canvas is the official one.</p>",
+  "mi-grades.webp", "Grades over time chart and the class list below it circled"),
 ]
 yours = [
  step("Open Settings",
   "<p>Click the <strong>gear</strong> next to <strong>Tasks</strong>. Settings opens in a new tab. Changes save on their own.</p>",
   "mi-gear.webp", "The gear next to Tasks, circled"),
- step("Pick a theme, card size and rounded corners",
-  "<p>Under <strong>Dashboard card look</strong>:</p><ul><li><strong>1</strong> A <strong>theme</strong>: Classic RJ, Pastel, Neon, Sunset, Ocean, Forest, Midnight or High contrast.</li>"
-  "<li><strong>2</strong> <strong>Card size</strong>: Compact fits more classes on the screen.</li>"
-  "<li><strong>3</strong> <strong>Rounded, raised cards</strong>.</li></ul>"
+ step("Pick a theme, card size and card style",
+  "<p>Under <strong>Make it yours</strong>:</p><ul><li><strong>1</strong> A <strong>theme</strong>: Classic RJ, Pastel, Neon, Sunset, Ocean, Forest, Midnight or High contrast.</li>"
+  "<li><strong>2</strong> <strong>Card size</strong>: Compact fits more classes; Extra large has room for more of what's due.</li>"
+  "<li><strong>3</strong> <strong>Card style</strong>: Flat, Raised or 3D.</li></ul>"
   "<p>Go back to your Dashboard to see it.</p>",
-  "mi-set-cards.webp", "Settings: Dashboard card look with the themes, card size and Rounded, raised cards circled", cap="The RJ Tasks Settings page."),
+  "mi-set-cards.webp", "Settings: theme, card size and card style choices circled", cap=SET),
+ step("Put your own picture on a card",
+  "<p>Point at a class card that's a plain color and click <strong>Picture</strong> <strong>(1)</strong>. Pick any picture from your computer.</p>"
+  "<p>Only you see it, and it isn't uploaded anywhere. If your teacher chose a picture for the class, that one stays.</p>",
+  "mi-own-pic.webp", "A class card with your own picture and the Picture button circled"),
+ step("Turn pictures off, or color the panel",
+  "<ul><li><strong>1</strong> Turns the <strong>Picture</strong> button on or off. <strong>Remove all my card pictures</strong> clears them.</li>"
+  "<li><strong>2</strong> Colors the RJ Tasks panel to match your theme.</li></ul>",
+  "mi-set-pics.webp", "Settings: Your own pictures on plain cards and Color the RJ Tasks panel to match circled", cap=SET),
  step("Take the glare off the white",
-  "<p>Under <strong>Page background</strong>, try <strong>Warm paper</strong> or <strong>Cool gray</strong>. Or check <strong>Dark mode for Canvas</strong>.</p>"
+  "<ul><li><strong>1</strong> <strong>Page background</strong>: Soft white, Warm paper or Cool gray covers the whole screen evenly, like Night light.</li>"
+  "<li><strong>2</strong> <strong>Dark mode for Canvas</strong>. Check <strong>Softer dark</strong> under it for gentler contrast at night.</li></ul>"
   "<p>Quizzes stay light, and anything your teachers post keeps the colors they chose.</p>",
-  "mi-set-glare.webp", "Settings: Page background choices and Dark mode", cap="The RJ Tasks Settings page."),
+  "mi-set-glare.webp", "Settings: Page background choices and Dark mode circled", cap=SET),
+ step("Pick a font that's easier to read",
+  "<p>Under <strong>Reading</strong>:</p><ul><li><strong>1</strong> A <strong>reading font</strong>: Canvas's own, Atkinson Hyperlegible or Lexend. It changes Canvas, your teachers' pages and the box you type answers in.</li>"
+  "<li><strong>2</strong> <strong>Roomier text</strong>: more space between letters, words and lines, in what your teachers write or everywhere.</li></ul>"
+  "<p>Only your screen changes. What you turn in keeps the normal font.</p>",
+  "mi-set-read.webp", "Settings: Reading font choices and Roomier text circled", cap=SET),
  step("Change one class's color or name",
   "<p>This is Canvas's own menu, so it also shows in the Canvas app.</p>"
   "<ul><li><strong>1</strong> Click the <strong>⋮</strong> on a class card.</li><li><strong>2</strong> Stay on <strong>Color</strong>.</li>"
@@ -76,11 +97,15 @@ track = [
   "<p>Class and lecture notes go in OneNote or Word.</p>",
   "mi-notes.webp", "Notes tab with Add a task instead and the notes box circled"),
  step("Check off work you turned in on paper",
-  "<p>Some work never gets turned in online. Click the <strong>✓</strong> <strong>(1)</strong> to clear it from your list. It's also marked done in Canvas's planner.</p>",
+  "<p>Some work never gets turned in online. Click the <strong>✓</strong> <strong>(1)</strong> to clear it from your list, or check its box on the class card. It's also marked done in Canvas's planner.</p>",
   "mi-check.webp", "Up Next with the check button circled"),
+ step("Keep work on your list after you turn it in",
+  "<p>For work that comes in parts, like a draft now and the final later, check <strong>Keep work on my list after I turn it in</strong> <strong>(1)</strong>. It's under <strong>What to show</strong>.</p>"
+  "<p>Turned-in work stays on Up Next until you check it off, it's graded, or its due date passes.</p>",
+  "mi-set-keep.webp", "Settings: Keep work on my list after I turn it in circled", wide=True, cap=SET),
  step("Get confetti",
   "<p>Finish all of a class's work and you get confetti. It's on unless you turned it off: Settings → <strong>Extras</strong>.</p>",
-  "mi-set-confetti.webp", "Settings: Extras with Confetti when you finish a class's work", wide=True, cap="The RJ Tasks Settings page."),
+  "mi-set-confetti.webp", "Settings: Extras with Confetti when you finish a class's work", wide=True, cap=SET),
 ]
 
 page = f"""<!doctype html>
@@ -105,7 +130,7 @@ page = f"""<!doctype html>
 <main class="wrap walk">
   <h1>Make RJ Tasks yours</h1>
   <p class="lede">Themes, colors, notes, grades on your cards: most of what students asked for is already in RJ Tasks for Students. Here's where to find each one. Click any picture to see it bigger.</p>
-  <p class="tip">Only your Dashboard, menus and RJ Tasks change. Anything your teachers post always looks exactly the way they made it.</p>
+  <p class="tip">Only your screen changes. Anything your teachers post keeps the colors and pictures they chose. A reading font, if you pick one, changes only the letters.</p>
   <ul class="jump-list"><li><a href="#see">See more at a glance</a></li><li><a href="#yours">Change the look</a></li><li><a href="#track">Keep track</a></li><li><a href="#help">Ask for more</a></li></ul>
 
   <h2 id="see">1. See more at a glance</h2>
