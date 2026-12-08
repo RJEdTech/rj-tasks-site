@@ -1,0 +1,34 @@
+name: Homepage
+# Keeps the homepage's version and Updated date in step with the Edge store.
+on:
+  schedule:
+    - cron: '23 */4 * * *'
+  push:
+    branches: [main]
+    paths: [build.py, template.html, illustrations.py, .github/workflows/homepage.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: homepage
+  cancel-in-progress: false
+jobs:
+  homepage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 build.py
+        env:
+          # pushed or run by hand: fail loudly if the store can't be read; scheduled runs just wait
+          RJ_REQUIRE_STORE: ${{ github.event_name != 'schedule' && '1' || '' }}
+      - name: Commit if the version changed
+        run: |
+          git add index.html
+          if git diff --cached --quiet; then echo "Homepage already up to date"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Homepage: version $(grep -o '<dt>Version</dt><dd>[0-9.]*' index.html | grep -o '[0-9.]*$')"
+          git push
