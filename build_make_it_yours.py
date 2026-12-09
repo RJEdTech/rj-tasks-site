@@ -61,13 +61,13 @@ yours = [
   "<p>Go back to your Dashboard to see it.</p>",
   "mi-set-cards.webp", "Settings: theme, card size and card style choices circled", cap=SET),
  step("Put your own picture on a card",
-  "<p>Point at a class card that's a plain color and click <strong>Picture</strong> <strong>(1)</strong>. Pick any picture from your computer.</p>"
-  "<p>Only you see it, and it isn't uploaded anywhere. If your teacher chose a picture for the class, that one stays.</p>",
+  "<p>Point at any class card and click <strong>Add picture</strong> <strong>(1)</strong>. Pick any picture from your computer.</p>"
+  "<p>Only you see it, and it isn't uploaded anywhere. If your teacher chose a picture for the class, yours covers it on your screen; <strong>Remove picture</strong> brings your teacher's back.</p>",
   "mi-own-pic.webp", "A class card with your own picture and the Picture button circled"),
  step("Turn pictures off, or color the panel",
   "<ul><li><strong>1</strong> Turns the <strong>Picture</strong> button on or off. <strong>Remove all my card pictures</strong> clears them.</li>"
   "<li><strong>2</strong> Colors the RJ Tasks panel to match your theme.</li></ul>",
-  "mi-set-pics.webp", "Settings: Your own pictures on plain cards and Color the RJ Tasks panel to match circled", cap=SET),
+  "mi-set-pics.webp", "Settings: Your own pictures on class cards and Color the RJ Tasks panel to match circled", cap=SET),
  step("Take the glare off the white",
   "<ul><li><strong>1</strong> <strong>Page background</strong>: Soft white, Warm paper or Cool gray covers the whole screen evenly, like Night light.</li>"
   "<li><strong>2</strong> <strong>Dark mode for Canvas</strong>. Check <strong>Softer dark</strong> under it for gentler contrast at night.</li></ul>"
