@@ -101,7 +101,7 @@ page = f"""<!doctype html>
 <main class="wrap walk">
   <h1>Plan your week with My Plan</h1>
   <p class="lede">My Plan helps you decide when you'll do each thing that's due, so nothing sneaks up on you. It takes about a minute per assignment. Click any picture to see it bigger.</p>
-  <p class="tip">New in RJ Tasks for Students 3.0, coming in January. Your plan stays on your laptop. Teachers and parents don't see it.</p>
+  <p class="tip">New in RJ Tasks for Students 3.0. Your plan stays on your laptop. Teachers and parents don't see it.</p>
   <ul class="jump-list"><li><a href="#plan">Plan your week</a></li><li><a href="#work">Do the work</a></li><li><a href="#more">More</a></li></ul>
 
   <h2 id="plan">1. Plan your week</h2>
