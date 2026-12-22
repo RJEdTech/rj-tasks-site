@@ -53,8 +53,9 @@ work = [
  step("Start opens the assignment",
   "<ul><li><strong>1</strong> On assignment, module, grades and other pages, RJ Tasks is a column on the right. Canvas moves over; nothing is covered.</li>"
   "<li><strong>2</strong> <strong>Fold</strong> tucks it to the side when you need room.</li>"
-  "<li><strong>3</strong> Above your teacher's directions, an RJ Tasks box shows tonight's part.</li></ul>",
-  "p7-column.webp", "The RJ Tasks column, the Fold button and the RJ Tasks box on an assignment circled", wide=True),
+  "<li><strong>3</strong> Don't need the Tell Mr. Beyer button? The <strong>×</strong> hides it. Settings → Where it appears brings it back.</li>"
+  "<li><strong>4</strong> Above your teacher's directions, an RJ Tasks box shows your teacher's steps, and tonight's part once it's on your plan.</li></ul>",
+  "p7-column.webp", "The RJ Tasks column, the Fold button, the × on Tell Mr. Beyer and the RJ Tasks box on an assignment circled", wide=True),
  step("Check off your teacher's steps",
   "<ul><li><strong>1</strong> <strong>Listen</strong> reads the page to you (Canvas's Immersive Reader). <strong>Ask my teacher</strong> is in step 10.</li>"
   "<li><strong>2</strong> If your teacher numbered the steps, they're here, word for word. Check each one off as you go.</li>"
